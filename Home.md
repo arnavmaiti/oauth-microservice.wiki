@@ -62,7 +62,8 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 * Security scanning with Trivy, integration tests in CI/CD.
 
 # 🏗 Proposed Repository Structure
-`auth-platform/
+```
+auth-platform/
 ├── charts/                # Helm charts for deployment
 │   ├── auth-service/
 │   ├── user-service/
@@ -86,7 +87,8 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 ├── scripts/               # CI/CD & local tooling
 ├── k8s/                   # YAML manifests (optional)
 ├── docs/                  # Swagger/OpenAPI docs
-└── Makefile               # Build commands`
+└── Makefile               # Build commands
+```
 
 # 🔥 Why Go + K8s is Next-Level
 * Performance & Scalability: Go handles concurrency better for high-volume token issuance.
