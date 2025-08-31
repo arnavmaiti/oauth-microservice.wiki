@@ -63,30 +63,30 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 
 # 🏗 Proposed Repository Structure
 auth-platform/
-├── charts/                # Helm charts for deployment
-│   ├── auth-service/
-│   ├── user-service/
-│   └── client-service/
-├── services/
-│   ├── auth-service/
-│   │   ├── main.go
-│   │   ├── handlers/
-│   │   ├── models/
-│   │   └── oauth/         # OAuth/OIDC logic
-│   ├── user-service/
-│   └── client-service/
-├── pkg/
-│   ├── config/            # Shared config loaders
-│   ├── db/                # DB migrations & models
-│   └── jwt/               # JWT signing/verification
-├── frontend/              # React/Next.js dashboard
-│   ├── components/
-│   ├── pages/
-│   └── api/
-├── scripts/               # CI/CD & local tooling
-├── k8s/                   # YAML manifests (optional)
-├── docs/                  # Swagger/OpenAPI docs
-└── Makefile               # Build commands
+`├── charts/                # Helm charts for deployment`
+`│   ├── auth-service/`
+`│   ├── user-service/`
+`│   └── client-service/`
+`├── services/`
+`│   ├── auth-service/`
+`│   │   ├── main.go`
+`│   │   ├── handlers/`
+`│   │   ├── models/`
+`│   │   └── oauth/         # OAuth/OIDC logic`
+`│   ├── user-service/`
+`│   └── client-service/`
+`├── pkg/`
+`│   ├── config/            # Shared config loaders`
+`│   ├── db/                # DB migrations & models`
+`│   └── jwt/               # JWT signing/verification`
+`├── frontend/              # React/Next.js dashboard`
+`│   ├── components/`
+`│   ├── pages/`
+`│   └── api/`
+`├── scripts/               # CI/CD & local tooling`
+`├── k8s/                   # YAML manifests (optional)`
+`├── docs/                  # Swagger/OpenAPI docs`
+`└── Makefile               # Build commands`
 
 # 🔥 Why Go + K8s is Next-Level
 * Performance & Scalability: Go handles concurrency better for high-volume token issuance.
