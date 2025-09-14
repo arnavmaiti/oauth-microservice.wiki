@@ -16,50 +16,47 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 
 # 🗺️ Roadmap
 
-## Phase 1 – Core Go OAuth2 Server
-* Use Go frameworks:
-> * golang.org/x/oauth2 for OAuth logic.
-> * [go-oidc](https://github.com/coreos/go-oidc?utm_source=chatgpt.com) for OIDC support.
-> * chi or gorilla/mux for REST routing.
-* Build endpoints: /authorize, /token, /userinfo.
-* Store users, clients, tokens in PostgreSQL with gorm or sqlc.
-* JWT signing with golang-jwt/jwt.
-* Add Helm charts to deploy to Kubernetes.
+## Phase 1 – Core Infrastructure (✅ Done)
+* Postgres + migrations.
+* Go service skeleton + health/readiness probes.
+* Helm + Kubernetes + Ingress for local dev.
 
-## Phase 2 – OIDC + Discovery
-* Implement /.well-known/openid-configuration.
-* JWKS endpoint for public key distribution.
-* Structured config for multiple environments (dev/stage/prod).
-* Deploy Auth Server as a Kubernetes Deployment with a LoadBalancer Service.
+## Phase 2 – OAuth2 Core (Auth Service)
 
-## Phase 3 – Admin & Developer Portal (React)
-* Next.js or CRA + Tailwind for a clean UI.
-* CRUD APIs for:
-> * Registering OAuth clients (client IDs, secrets).
-> * User admin (roles, MFA enrollment).
-> * Token revocation & stats.
-* Authentication via the same OAuth2 flows (dogfooding your own server!).
+* Auth Service: /authorize, /token, /register.
+* DB schema: users, clients, tokens, authorization codes.
+* Migration version tracking.
 
-## Phase 4 – Microservices Split
-* Split out:
-> * auth-service (token logic, flows)
-> * user-service (user data, MFA)
-> * client-service (app registration)
-> * audit-service (login/token logs)
-* Use gRPC or REST between services.
-* Add Kubernetes Ingress for routing.
+## Phase 3 – Microservice Split
 
-## Phase 5 – Scaling & Security
-* Horizontal Pod Autoscaling in Kubernetes.
-* Vault integration for secrets.
-* NetworkPolicies and RBAC for services.
-* Add PKCE, refresh token rotation, and MFA support.
+* Separate services:
+** Auth Service → OAuth2 flows.
+** User Service → user management.
+** Admin Service → admin dashboards (Go APIs + React UI).
+* Shared Postgres schema.
+* Introduce service-to-service auth.
 
-## Phase 6 – Federation & Advanced Features
-* Add SAML or OIDC federation (Google, Azure AD).
-* SCIM endpoints for provisioning.
-* Optional: Write a CLI (cobra) for developers to interact with your platform.
-* Security scanning with Trivy, integration tests in CI/CD.
+## Phase 4 – Developer Portal Service
+* Developer Service → client registration, key rotation, testing flows.
+* ReactJS frontend for developers.
+* Ingress / API gateway routes traffic to appropriate service.
+
+## Phase 5 – Production Hardening & Advanced Features
+* Vault Integration:
+** Store DB credentials, client secrets, JWT signing keys in Vault.
+** Pull secrets dynamically into services using Kubernetes auth (Kubernetes Auth Method).
+* Horizontal Pod Autoscaling (HPA):
+** Define CPU/memory metrics for auth-service, user-service, developer-service.
+** Autoscale deployments based on load.
+* PKCE support, refresh token rotation, fine-grained scopes.
+* JWKS endpoint & .well-known/openid-configuration.
+* Audit logging microservice.
+* Optional: multi-tenancy, federation / external IdP.
+
+# Key Benefits
+* Vault Integration → removes secrets from Kubernetes Secrets, improves security posture.
+* HPA → scales services dynamically under load, making IAM highly available.
+* Keeps microservices loosely coupled, easier to scale individual components (auth-service vs user-service vs portals).
 
 # 🏗 Proposed Repository Structure
 ```
