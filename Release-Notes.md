@@ -26,3 +26,13 @@
     * Values.yaml supports dev vs prod differences
 
 * [v2.0.0](https://github.com/arnavmaiti/oauth-microservice/wiki/Version-2.0.0)
+  * PostGRES schema updated with new tables
+  * Following endpoints implemented:
+```
+Endpoint           | Method | Purpose
+/register          | POST   | Create new users in Postgres
+/authorize         | GET    | Initiate OAuth2 authorization code flow
+/token             | POST   | Exchange authorization code for access token & refresh token; supports refresh token flow
+/introspect        | POST   | Validate access token and return metadata (user, scopes, expiry)
+/revoke (optional) | POST   | Revoke access or refresh tokens
+```
