@@ -21,7 +21,7 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 * Go service skeleton + health/readiness probes.
 * Helm + Kubernetes + Ingress for local dev.
 
-## Phase 2 – OAuth2 Core (Auth Service)
+## Phase 2 – OAuth2 Core (Auth Service) (✅ Done)
 
 * Auth Service: /authorize, /token, /register.
 * DB schema: users, clients, tokens, authorization codes.
