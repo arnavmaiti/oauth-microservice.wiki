@@ -2,6 +2,7 @@
 
 <details>
   <summary>v1.0.0</summary>
+
   * [v1.0.0](https://github.com/arnavmaiti/oauth-microservice/wiki/Version-1.0.0)
   * Postgres Setup
     * Deployment + PersistentVolumeClaim
