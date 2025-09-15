@@ -1,4 +1,4 @@
-# Releases
+# :rocket: Releases
 
 <details>
   <summary>v1.0.0</summary>
