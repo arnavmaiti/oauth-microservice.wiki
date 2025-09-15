@@ -5,7 +5,7 @@
 
 ## :bug: Bug Fixes
 
-## How to create user and test flow
+## :book: How to create user and test flow
 ### Step 1: Register a new user
 * Method: POST
 * URL: http://localhost:8080/register 
