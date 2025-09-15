@@ -1,9 +1,19 @@
 # :sparkles: Version 2.0.0
 
 ## :rocket: New Features
-
+* PostGRES schema updated with new tables
+* Following endpoints implemented:
+```
+Endpoint           | Method | Purpose
+/register          | POST   | Create new users in Postgres
+/authorize         | GET    | Initiate OAuth2 authorization code flow
+/token             | POST   | Exchange authorization code for access token & refresh token; supports refresh token flow
+/introspect        | POST   | Validate access token and return metadata (user, scopes, expiry)
+/revoke (optional) | POST   | Revoke access or refresh tokens
+```
 
 ## :bug: Bug Fixes
+* Nothing here
 
 ## :book: How to Create User and Test Flow
 ### Step 1: Register a new user
