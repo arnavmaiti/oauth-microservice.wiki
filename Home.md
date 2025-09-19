@@ -30,9 +30,9 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 ## Phase 3 – Microservice Split
 
 * Separate services:
-** Auth Service → OAuth2 flows.
-** User Service → user management.
-** Admin Service → admin dashboards (Go APIs + React UI).
+  * Auth Service → OAuth2 flows.
+  * User Service → user management.
+  * Admin Service → admin dashboards (Go APIs + React UI).
 * Shared Postgres schema.
 * Introduce service-to-service auth.
 
@@ -43,11 +43,11 @@ Go-based OAuth 2.0 + OIDC Authorization Server with a React frontend, designed t
 
 ## Phase 5 – Production Hardening & Advanced Features
 * Vault Integration:
-** Store DB credentials, client secrets, JWT signing keys in Vault.
-** Pull secrets dynamically into services using Kubernetes auth (Kubernetes Auth Method).
+  * Store DB credentials, client secrets, JWT signing keys in Vault.
+  * Pull secrets dynamically into services using Kubernetes auth (Kubernetes Auth Method).
 * Horizontal Pod Autoscaling (HPA):
-** Define CPU/memory metrics for auth-service, user-service, developer-service.
-** Autoscale deployments based on load.
+  * Define CPU/memory metrics for auth-service, user-service, developer-service.
+  * Autoscale deployments based on load.
 * PKCE support, refresh token rotation, fine-grained scopes.
 * JWKS endpoint & .well-known/openid-configuration.
 * Audit logging microservice.
