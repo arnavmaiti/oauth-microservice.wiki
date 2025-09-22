@@ -3,8 +3,7 @@
 ### Request
 * The RFC 6749 format specifies the following request parameters based on [Section 4.1.1](https://datatracker.ietf.org/doc/html/rfc6749#section-4.1.1)
   * response_type
-    * 
-Required
+    * Required
     * Value MUST be set to "code".
   * client_id
     * Required
