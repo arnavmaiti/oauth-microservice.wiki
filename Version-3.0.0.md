@@ -43,8 +43,8 @@ VALUES (
 
 ### Step 3: Request an authorization code
 * Method: GET
-* URL: (http://localhost:8080/authorize?response_type=code&client_id=demo-client&redirect_uri=http://localhost:3000/callback&scope=read%20write&state=xyz123&user_id=<USER_ID>)[http://localhost:8080/authorize?response_type=code&client_id=demo-client&redirect_uri=http://localhost:3000/callback&scope=read%20write&state=xyz123&user_id=<USER_ID>]
-* Response: http://localhost:8080/callback?code=<AUTH_CODE>&state=xyz123
+* URL: [http://localhost:8080/authorize?response_type=code&client_id=demo-client&redirect_uri=http://localhost:3000/callback&scope=read%20write&state=xyz123&user_id=<USER_ID>](http://localhost:8080/authorize?response_type=code&client_id=demo-client&redirect_uri=http://localhost:3000/callback&scope=read%20write&state=xyz123&user_id=<USER_ID>)
+* Response: [http://localhost:8080/callback?code=<AUTH_CODE>&state=xyz123](http://localhost:8080/callback?code=<AUTH_CODE>&state=xyz123)
 
 ### Step 4: Exchange authorization code for access & refresh tokens
 * Method: POST
