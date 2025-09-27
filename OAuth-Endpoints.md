@@ -45,7 +45,20 @@ The RFC 6749 format specifies the following response parameters based on [Sectio
 # /token
 
 ## Request
-The RFC 6749 format specifies the following request parameters for password based on [Section 2.3.1](https://datatracker.ietf.org/doc/html/rfc6749#section-2.3.1)
+The RFC 6749 format specifies the following request parameters based on:
+* [Section 2.3.1](https://datatracker.ietf.org/doc/html/rfc6749#section-2.3.1)
+  * Sample Request: `grant_type=refresh_token&refresh_token=tGzv3JOkF0XG5Qx2TlKWIA&client_id=s6BhdRkqt3&client_secret=7Fjfp0ZBr1KtDRbnfVdmIw`
+* [Section 4.1.3](https://datatracker.ietf.org/doc/html/rfc6749#section-4.1.3)
+  * Sample Request: `grant_type=authorization_code&code=SplxlOBeZQQYbYS6WxSbIA&redirect_uri=https%3A%2F%2Fclient%2Eexample%2Ecom%2Fcb`
+* [Section 4.3.2](https://datatracker.ietf.org/doc/html/rfc6749#section-4.3.2)
+  * Sample Request: `grant_type=password&username=johndoe&password=A3ddj3w`
+* [Section 4.4.2](https://datatracker.ietf.org/doc/html/rfc6749#section-4.4.2)
+  *  Sample Request: `grant_type=client_credentials`
+* Future - [Section 4.5](https://datatracker.ietf.org/doc/html/rfc6749#section-4.5)
+  * Sample Request: `grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Asaml2-bearer&assertion=PEFzc2VydGlvbiBJc3N1ZUluc3RhbnQ9IjIwMTEtMDU[...omitted for brevity...]aG5TdGF0ZW1lbnQ-PC9Bc3NlcnRpb24-`
+* [Section 6](https://datatracker.ietf.org/doc/html/rfc6749#section-6)
+  * Sample Request: `grant_type=refresh_token&refresh_token=tGzv3JOkF0XG5Qx2TlKWIA`
+
 | Request Parameter | Required | Remarks |
 | --- | --- | --- |
 
