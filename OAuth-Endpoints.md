@@ -1,9 +1,9 @@
 # Endpoint List
-* [/authorize Endpoint](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#authorize-endpoint)
+* [/authorize](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#authorize)
   * [Request](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#request)
   * [Response](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#response)
 
-# /authorize Endpoint
+# /authorize
 ## Request
 The RFC 6749 format specifies the following request parameters based on [Section 4.1.1](https://datatracker.ietf.org/doc/html/rfc6749#section-4.1.1)
 | Request Parameter | Required | Remarks |
