@@ -2,6 +2,9 @@
 * [/authorize](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#authorize)
   * [Request](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#request)
   * [Response](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#response)
+* [/token](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#token)
+  * [Request](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#request-1)
+  * [Response](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#response-1)
 
 # /authorize
 
