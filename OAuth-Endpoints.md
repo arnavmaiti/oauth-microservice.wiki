@@ -61,6 +61,7 @@ The RFC 6749 format specifies the following request parameters based on:
 
 | Request Parameter | Required | Remarks |
 | --- | --- | --- |
+| grant_type | Required | Value MUST be set to one of refresh_token, authorization_code, password, client_credentials and urn(future) |
 
 ## Response
 | Response Parameter | Remarks |
