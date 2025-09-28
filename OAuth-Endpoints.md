@@ -60,9 +60,12 @@ The RFC 6749 format specifies the following request parameters based on:
 * [Section 6](https://datatracker.ietf.org/doc/html/rfc6749#section-6)
   * Sample Request: `grant_type=refresh_token&refresh_token=tGzv3JOkF0XG5Qx2TlKWIA`
 
-| Request Parameter | Required | Remarks |
-| --- | --- | --- |
-| grant_type | Required | Value MUST be set to one of `refresh_token`, `authorization_code`, `password`, `client_credentials` and `urn`(future) |
+| Grant Type | Request Parameter | Required | Remarks |
+| --- | --- | --- | --- |
+| All | grant_type | Required | Value MUST be set to one of `refresh_token`, `authorization_code`, `password`, `client_credentials` and `urn`(future) |
+| authorization_code | code | Required | The authorization code received from the authorization server. |
+| authorization_code | redirect_uri | Required | REQUIRED, if the "redirect_uri" parameter was included in the authorization request as described in Section 4.1.1, and their values MUST be identical. |
+| authorization_code | client_id | Required | REQUIRED, if the client is not authenticating with the authorization server as described in Section 3.2.1. |
 
 ## Response
 | Response Parameter | Remarks |
