@@ -35,7 +35,7 @@ INSERT INTO oauth_clients (client_id, client_secret, redirect_uris, scopes, gran
 VALUES (
     'demo-client',
     'demo-secret',
-    ARRAY['http://localhost:3000/callback'],
+    ARRAY['http://localhost:8080/callback'],
     'read write',
     ARRAY['authorization_code', 'refresh_token']
 );
