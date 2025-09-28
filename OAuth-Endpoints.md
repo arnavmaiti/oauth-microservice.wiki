@@ -71,3 +71,14 @@ The RFC 6749 format specifies the following request parameters based on:
 | expires_in | The lifetime in seconds of the access token.  For example, the value "3600" denotes that the access token will expire in one hour from the time the response was generated. If omitted, the authorization server SHOULD provide the expiration time via other means or document the default value. |
 | refresh_token | The refresh token, which can be used to obtain new access tokens using the same authorization grant as described in Section 6. |
 | scope | OPTIONAL, if identical to the scope requested by the client; otherwise, REQUIRED.  The scope of the access token as described by Section 3.3. |
+
+## Error
+The RFC 6749 format specifies the following response parameters based on [Section 5.2](https://datatracker.ietf.org/doc/html/rfc6749#section-5.2)
+| Error codes | Remarks |
+| --- | --- |
+| invalid_request | The request is missing a required parameter, includes an unsupported parameter value (other than grant type), repeats a parameter, includes multiple credentials, utilizes more than one mechanism for authenticating the client, or is otherwise malformed. |
+| invalid_client | Client authentication failed (e.g., unknown client, no client authentication included, or unsupported authentication method).  The authorization server MAY return an HTTP 401 (Unauthorized) status code to indicate which HTTP authentication schemes are supported.  If the client attempted to authenticate via the "Authorization" request header field, the authorization server MUST respond with an HTTP 401 (Unauthorized) status code and include the "WWW-Authenticate" response header field matching the authentication scheme used by the client. |
+| invalid_grant | The provided authorization grant (e.g., authorization code, resource owner credentials) or refresh token is invalid, expired, revoked, does not match the redirection URI used in the authorization request, or was issued to another client. |
+| unauthorized_client | The authenticated client is not authorized to use this authorization grant type. |
+| unsupported_grant_type | The authorization grant type is not supported by the authorization server. |
+| invalid_scope | The requested scope is invalid, unknown, malformed, or exceeds the scope granted by the resource owner. |
