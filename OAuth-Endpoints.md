@@ -6,6 +6,7 @@
 * [/token](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#token)
   * [Request](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#request-1)
   * [Response](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#response-1)
+  * [Error](https://github.com/arnavmaiti/oauth-microservice/wiki/OAuth-Endpoints#error-1)
 
 # /authorize
 
