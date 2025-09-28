@@ -65,7 +65,8 @@ The RFC 6749 format specifies the following request parameters based on:
 | All | grant_type | Required | Value MUST be set to one of `refresh_token`, `authorization_code`, `password`, `client_credentials` and `urn`(future) |
 | authorization_code | code | Required | The authorization code received from the authorization server. |
 | authorization_code | redirect_uri | Required | REQUIRED, if the "redirect_uri" parameter was included in the authorization request as described in Section 4.1.1, and their values MUST be identical. |
-| authorization_code | client_id | Required | REQUIRED, if the client is not authenticating with the authorization server as described in Section 3.2.1. |
+| authorization_code | client_id | Required | REQUIRED, if the client is not authenticating with the authorization server as described in Section 3.2.1. | refresh_token | refresh_token | Required | The refresh token issued to the client. |
+| refresh_token | scope | Optional | The scope of the access request as described by Section 3.3.  The requested scope MUST NOT include any scope not originally granted by the resource owner, and if omitted is treated as equal to the scope originally granted by the resource owner. |
 
 ## Response
 | Response Parameter | Remarks |
