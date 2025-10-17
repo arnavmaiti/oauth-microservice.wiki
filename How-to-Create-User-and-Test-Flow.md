@@ -96,3 +96,21 @@ client_secret | secret123
   "token_type": "Bearer"
 }
 ```
+# Step 7: Client credentials flow
+* Method: POST
+* URL: http://localhost:8080/token
+* Body: (x-www-form-urlencoded)
+```
+Key           | Value
+grant_type    | client_credentials
+client_id     | client123
+client_secret | secret123
+```
+* Response:
+```
+{
+  "access_token": "<NEW_ACCESS_TOKEN>",
+  "expires_in": 3600,
+  "token_type": "Bearer"
+}
+```
