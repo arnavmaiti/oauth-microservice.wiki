@@ -114,3 +114,24 @@ client_secret | secret123
   "token_type": "Bearer"
 }
 ```
+# Step 8: Password flow
+* Method: POST
+* URL: http://localhost:8080/token
+* Body: (x-www-form-urlencoded)
+```
+Key           | Value
+grant_type    | client_credentials
+client_id     | client123
+client_secret | secret123
+username      | arnav
+password      | StrongPass123
+```
+* Response:
+```
+{
+  "access_token": "<NEW_ACCESS_TOKEN>",
+  "refresh_token": "<NEW_REFRESH_TOKEN>",
+  "expires_in": 3600,
+  "token_type": "Bearer"
+}
+```
