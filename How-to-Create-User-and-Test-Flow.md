@@ -28,7 +28,7 @@ VALUES (
     'demo-secret',
     ARRAY['http://localhost:8080/callback'],
     'read write',
-    ARRAY['authorization_code', 'refresh_token']
+    ARRAY['authorization_code', 'refresh_token', 'client_credentials']
 );
 ```
 
